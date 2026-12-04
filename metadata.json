@@ -1,0 +1,6 @@
+{
+  "name": "ClearList",
+  "description": "A clean, fast To-Do List web app with full CRUD operations and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
